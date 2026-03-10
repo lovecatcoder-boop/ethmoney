@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+*.lock
+*.log
+.test_storage_tmp/
+tmp*/
+pytest-cache-files-*/
+src/*.egg-info/
+.DS_Store
+
+# local-only
+.env
+

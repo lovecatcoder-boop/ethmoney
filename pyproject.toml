@@ -1,0 +1,15 @@
+[project]
+name = "ethmoney-okx-bot"
+version = "0.1.0"
+description = "OKX ETH-USDT-SWAP SMA(5/20) crossover trading bot (no web/db)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "python-okx>=0.4.0",
+]
+
+[project.scripts]
+ethmoney-okx-bot = "ethmoney_okx_bot.__main__:main"
+
+[tool.uv]
+dev-dependencies = []
